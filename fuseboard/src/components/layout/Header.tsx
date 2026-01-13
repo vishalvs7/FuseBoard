@@ -10,10 +10,11 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   
   const navLinks = [
-    { href: '/marketing', label: 'Home' },
+    
     { href: '/marketing/pricing', label: 'Pricing' },
     { href: '/marketing/about', label: 'About' },
     { href: '/marketing/contact', label: 'Contact' },
+    { href: '/marketing/features', label: 'Features' },
   ];
   
   return (
